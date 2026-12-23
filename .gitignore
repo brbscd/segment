@@ -1,0 +1,16 @@
+@"
+dataset/
+*.nii
+*.nii.gz
+.venv/
+venv/
+__pycache__/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+.idea/
+.vscode/
+.DS_Store
+._*
+"@ | Out-File -FilePath .gitignore -Encoding utf8
